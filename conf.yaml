@@ -1,0 +1,16 @@
+# OTAKU configuration
+#
+# OTAKU finds this file by looking in the app's folder and up to three folders above it,
+# so build/OTAKU.app uses this conf.yaml. Set OTAKU_CONFIG to use a different file.
+#
+# Relative paths are relative to this file's folder, so the whole project folder can be
+# moved or copied to another Mac. "~" and $HOME also work, as do absolute paths.
+# Folders inside Desktop, Documents or Downloads make macOS ask for permission the first time.
+#
+# Restart OTAKU after editing (./start.sh --restart).
+
+# Tasks (tasks.json) and shaped characters (characters/).
+data_dir: data
+
+# Pictures listed in Change Character; hachiware.png here is the default character.
+public_dir: public

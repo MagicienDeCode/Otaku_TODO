@@ -1,0 +1,28 @@
+# Build output (recreated by ./build.sh)
+build/
+
+# Personal data: your tasks, shaped characters, backups (data_dir in conf.yaml)
+data/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Icon?
+
+# Swift / Xcode tooling, in case it is ever used
+.build/
+.swiftpm/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local Claude Code settings
+.claude/settings.local.json
